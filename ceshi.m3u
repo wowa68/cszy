@@ -18,9 +18,9 @@ http://112.89.45.22:80/PLTV/88888973/224/3221225768/1000010000000006000000000033
 #EXTINF:-1 tvg-id="cctv2" tvg-name="cctv2" tvg-logo="https://live.404003.xyz/LOGO/CCTV2.png" group-title="央视",CCTV2高清
 http://112.89.33.7:80/PLTV/88888973/224/3221225767/10000100000000060000000000337109_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xB0xoYt5pz45xkfYvfDE3rwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 #EXTINF:-1 tvg-id="cctv3" tvg-name="cctv3" tvg-logo="https://live.404003.xyz/LOGO/CCTV3.png" group-title="央视",CCTV3高清
-http://112.89.45.22:80/PLTV/88888973/224/3221226350/10000100000000060000000001464865_0.smil/01.m3u8?fmt=ts2hls
+http://112.89.45.22:80/PLTV/88888973/224/3221226350/10000100000000060000000001464865_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7840,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowknjg8NSqNVsWY2LwTOy6B9:20181110091937,END&GuardEncType=2
 #EXTINF:-1 tvg-id="cctv4" tvg-name="cctv4" tvg-logo="https://live.404003.xyz/LOGO/CCTV4.png" group-title="央视",CCTV4高清
-http://112.89.45.22:80/PLTV/88888973/224/3221226356/10000100000000060000000001481216_0.smil/01.m3u8?fmt=ts2hls
+http://112.89.45.22:80/PLTV/88888973/224/3221226356/10000100000000060000000001481216_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7840,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowknjg8NSqNVsWY2LwTOy6B9:20181110091937,END&GuardEncType=2
 #EXTINF:-1 tvg-id="cctv5" tvg-name="cctv5" tvg-logo="https://live.404003.xyz/LOGO/CCTV5.png" group-title="央视",CCTV5高清
 http://112.89.33.8:80/PLTV/88888973/224/3221226352/10000100000000060000000001464824_0.smil/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="cctv5+" tvg-name="cctv5+" tvg-logo="https://live.404003.xyz/LOGO/CCTV5+.png" group-title="央视",CCTV5+体育高清
@@ -48,7 +48,7 @@ http://112.89.45.21:80/PLTV/88888973/224/3221226647/1000010000000006000000000207
 #EXTINF:-1 tvg-id="cctv16" tvg-name="cctv16" tvg-logo="https://live.404003.xyz/LOGO/CCTV16.png" group-title="央视",CCTV16高清
 http:///112.89.45.22:80/PLTV/88888973/224/3221226645/10000100000000060000000001772867_0.smil/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="cctv17" tvg-name="cctv17" tvg-logo="https://live.404003.xyz/LOGO/CCTV17.png" group-title="央视",CCTV17高清
-http://112.89.33.8:80/PLTV/88888973/224/3221226661/10000100000000060000000002070294_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xB0xoYt5pz45xkfYvfDE3rwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+http://112.89.33.8:80/PLTV/88888973/224/3221226661/10000100000000060000000002070294_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7840,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowknjg8NSqNVsWY2LwTOy6B9:20181110091937,END&GuardEncType=2
 #EXTINF:-1 tvg-id="cctv16" tvg-name="cctv16" tvg-logo="https://live.404003.xyz/LOGO/CCTV16.png" group-title="央视",CCTV164K
 http://112.89.45.22:80/PLTV/88888973/224/3221226625/10000100000000060000000001792989_0.smil/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://live.404003.xyz/LOGO/兵器科技.png" group-title="央视",CCTV兵器科技高清
@@ -172,7 +172,7 @@ http://112.89.33.7:80/PLTV/88888973/224/3221226646/10000100000000060000000002016
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://live.404003.xyz/LOGO/西藏卫视.png" group-title="卫视",西藏卫视高清
 http://112.89.33.4:80/PLTV/88888973/224/3221226705/371213179.smil/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.404003.xyz/LOGO/新疆卫视.png" group-title="卫视",新疆卫视高清
-http://112.89.33.4:80/PLTV/88888973/224/3221226708/371213193.smil/01.m3u8?fmt=ts2hls,504,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xB0xoYt5pz45xkfYvfDE3rwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
+http://112.89.33.4:80/PLTV/88888973/224/3221226708/371213193.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7840,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowknjg8NSqNVsWY2LwTOy6B9:20181110091937,END&GuardEncType=2
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.404003.xyz/LOGO/兵团卫视.png" group-title="卫视",兵团卫视高清
 http://112.89.33.4:80/PLTV/88888973/224/3221226711/371213205.smil/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://live.404003.xyz/LOGO/宁夏卫视.png" group-title="卫视",宁夏卫视高清
