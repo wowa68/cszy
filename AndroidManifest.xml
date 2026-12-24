@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    android:compileSdkVersion="33"
+    android:compileSdkVersionCodename="13"
+    package="com.sinyee.babybus.nurseryrhymes"
+    platformBuildVersionCode="33"
+    platformBuildVersionName="13"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature
+        android:name="android.hardware.type.television"
+        android:required="true" />
+    <uses-feature
+        android:name="android.software.leanback"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.touchscreen"
+        android:required="false" />
+    <!-- 允许该应用查看网络连接的相关信息，例如存在和连接的网络。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 允许该应用与WLAN接入点建立和断开连接，以及更改WLAN网络的设备配置。 -->
+    <uses-permission
+        android:name="android.permission.CHANGE_WIFI_STATE" />
+    <!-- 允许该应用访问设备的电话功能。此权限可让该应用确定本机号码和设备 ID、是否正处于通话状态以及拨打的号码。 -->
+    <uses-permission
+        android:name="android.permission.READ_PHONE_STATE" />
+    <!-- 允许该应用创建网络套接字和使用自定义网络协议。浏览器和其他某些应用提供了向互联网发送数据的途径，因此应用无需该权限即可向互联网发送数据。 -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+    <!-- 允许该应用读取您共享存储空间中的内容。 -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <!-- 允许该应用写入您共享存储空间中的内容。 -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <!-- 允许该应用查看WLAN网络的相关信息，例如是否启用了WLAN以及连接的WLAN设备的名称。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission
+        android:name="com.xiaomi.permission.AUTH_SERVICE" />
+    <!-- 允许该应用获取手机已知的帐号列表，其中可能包括由已安装的应用创建的所有帐号。 -->
+    <uses-permission
+        android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission
+        android:name="vivo.game.permission.OPEN_JUMP_INTENTS" />
+    <!-- 允许应用更改网络连接的状态。 -->
+    <uses-permission
+        android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <!-- 允许该应用检索近期运行的和当前正在运行的任务的相关信息。此权限可让该应用了解设备上使用了哪些应用。 -->
+    <uses-permission
+        android:name="android.permission.GET_TASKS" />
+    <!-- 允许应用请求安装文件包。 -->
+    <uses-permission
+        android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- 允许应用阻止手机进入休眠状态。 -->
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK" />
+    <uses-permission
+        android:name="android.permission.ACCESS_MOCK_LOCATION" />
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_VIDEO" />
+    <queries>
+        <package
+            android:name="com.sinyee.babybus.recommendapp" />
+        <package
+            android:name="com.sinyee.babybus.world" />
+        <package
+            android:name="com.sinyee.babybus.homeland" />
+        <package
+            android:name="com.sinyee.babybus.chants" />
+        <package
+            android:name="com.ailiyong.jojo.chants" />
+        <package
+            android:name="com.sinyee.babybus.talk2kiki" />
+        <package
+            android:name="com.sinyee.babybus.mathIII" />
+        <package
+            android:name="com.ailiyong.world.course" />
+        <package
+            android:name="com.sinyee.babybus.abc" />
+        <package
+            android:name="com.sinyee.babybus.voicerecognition" />
+        <package
+            android:name="com.sinyee.babybus.read" />
+        <package
+            android:name="com.sinyee.babybus.market" />
+        <package
+            android:name="com.sinyee.babybus.shopping" />
+        <package
+            android:name="com.sinyee.babybus.icecream" />
+        <package
+            android:name="com.sinyee.babybus.restaurant" />
+        <package
+            android:name="com.sinyee.babybus.princess" />
+        <package
+            android:name="com.sinyee.babybus.cat" />
+        <package
+            android:name="com.sinyee.babybus.adventure" />
+        <package
+            android:name="com.sinyee.babybus.drinks" />
+        <package
+            android:name="com.sinyee.babybus.garden" />
+        <package
+            android:name="com.sinyee.babybus.career" />
+        <package
+            android:name="com.sinyee.babybus.taxi" />
+        <package
+            android:name="com.sinyee.babybus.policemen" />
+        <package
+            android:name="com.sinyee.babybus.book" />
+        <package
+            android:name="com.sinyee.babybus.care" />
+        <package
+            android:name="com.sinyee.babybus.toilet" />
+        <package
+            android:name="com.sinyee.babybus.amusement" />
+        <package
+            android:name="com.sinyee.babybus.dinosaurIII" />
+    </queries>
+    <uses-permission
+        android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA" />
+    <uses-permission
+        android:name="android.permission.FLAG_GRANT_READ_URI_PERMISSION" />
+    <uses-permission
+        android:name="android.permission.FLAG_GRANT_WRITE_URI_PERMISSION" />
+    <!-- 当您使用此应用时，它可以使用相机拍摄照片和录制视频。 -->
+    <uses-permission
+        android:name="android.permission.CAMERA" />
+    <!-- 允许该应用在不向用户显示任何通知的情况下通过下载管理器下载文件。 -->
+    <uses-permission
+        android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
+    <permission
+        android:name="com.sinyee.babybus.nurseryrhymes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.sinyee.babybus.nurseryrhymes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <!-- 如果您授予了此权限，发布商应用将可以直接或间接获取有效的广告 ID。 -->
+    <uses-permission
+        android:name="com.google.android.gms.permission.AD_ID" />
+    <application
+        android:theme="@style/AppTheme"
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_launcher_default"
+        android:name="com.sinyee.babybus.android.MainApplication"
+        android:allowBackup="true"
+        android:largeHeap="true"
+        android:supportsRtl="true"
+        android:banner="@drawable/ic_launcher_default"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory">
+        <meta-data
+            android:name="design_width_in_dp"
+            android:value="@integer/common_design_width_in_dp" />
+        <meta-data
+            android:name="design_height_in_dp"
+            android:value="@integer/common_design_height_in_dp" />
+        <meta-data
+            android:name="design_width"
+            android:value="@integer/common_design_width_in_dp" />
+        <meta-data
+            android:name="design_height"
+            android:value="@integer/common_design_height_in_dp" />
+        <activity
+            android:theme="@style/Ott.Theme"
+            android:name="com.sinyee.babybus.android.main.SplashActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.MAIN" />
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+                <category
+                    android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.android.main.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.recommend.parentcenter.ParentCenterActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.recommend.parentcenter.FeedBackActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.recommend.parentcenter.CustomerServiceActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.ott.search.SearchActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.recommend.subject.SubjectDetailActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.recommend.column.activity.VideoColumnActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.recommend.record.VideoRecordActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/Ott.Theme.Black"
+            android:name="com.sinyee.babybus.recommend.areainfo.AreaInfoActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/common_translucent_theme"
+            android:name="com.sinyee.android.mvp.lowmemory.ResidueMemoryActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize">
+            <intent-filter>
+                <action
+                    android:name="com.sinyee.babybus.nurseryrhymes.com.sinyee.android.mvp.lowmemory.ResidueMemoryActivity" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/ad_opendefault_merge_file_path" />
+        </provider>
+        <provider
+            android:name="com.sinyee.android.util.Utils$FileProvider4UtilCode"
+            android:exported="false"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.utilcode.provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <meta-data
+            android:name="CHANNEL_CODE"
+            android:value="C004_1" />
+        <meta-data
+            android:name="CERT_TYPE"
+            android:value="zy" />
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.1" />
+        <meta-data
+            android:name="AD_PROJECT_ID"
+            android:value="6" />
+        <meta-data
+            android:name="AD_PRODUCT_ID"
+            android:value="241" />
+        <meta-data
+            android:name="Business_PRODUCT_ID"
+            android:value="3412" />
+        <meta-data
+            android:name="AD_CH_ID"
+            android:value="0" />
+        <meta-data
+            android:name="AD_TOKEN_TYPE"
+            android:value="0" />
+        <meta-data
+            android:name="AD_SECRET_KEY"
+            android:value="cBngVjHBsAzqFxEkGQoV4AH1TO7sDK6U" />
+        <meta-data
+            android:name="AD_XXTEA_KEY"
+            android:value="SSjkShU677t7yYpNl77gXABsbtOzLul2" />
+        <meta-data
+            android:name="AD_DES_KEY"
+            android:value="arnwFbte" />
+        <meta-data
+            android:name="Business_SECRET_KEY"
+            android:value="5b63bb16692c467c98ec27e4275cfa8a" />
+        <meta-data
+            android:name="Business_XXTEA_KEY"
+            android:value="3JHoKq4SEeDmC7CuGvzIoVdqclLEP4f3" />
+        <meta-data
+            android:name="Business_DES_KEY"
+            android:value="arnwFbte" />
+        <meta-data
+            android:name="SHARJAH_PROJECT_ID"
+            android:value="6" />
+        <meta-data
+            android:name="SHARJAH_PRODUCT_ID"
+            android:value="241" />
+        <meta-data
+            android:name="SHARJAH_SECRET_KEY"
+            android:value="cBngVjHBsAzqFxEkGQoV4AH1TO7sDK6U" />
+        <meta-data
+            android:name="SHARJAH_XXTEA_KEY"
+            android:value="SSjkShU677t7yYpNl77gXABsbtOzLul2" />
+        <meta-data
+            android:name="PLATFORM_TYPE"
+            android:value="is_platform_app" />
+        <activity
+            android:theme="@style/VideoPlay.Theme"
+            android:name="com.sinyee.babybus.android.videoplay.VideoPlayActivity"
+            android:persistent="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="sensorLandscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/activity_transparent"
+            android:name="com.sinyee.babybus.base.browser.vippackage.BrowserVipPackageActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" />
+        <activity
+            android:theme="@style/activity_transparent"
+            android:name="com.sinyee.babybus.base.browser.goodpackage.BrowserGoodPackageActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" />
+        <activity
+            android:theme="@style/account_base_TranslucentActivity"
+            android:name="com.sinyee.babybus.base.browser.login.BrowserLoginActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" />
+        <activity
+            android:theme="@style/account_base_TranslucentActivity"
+            android:name="com.sinyee.babybus.base.privacy.PrivacyWebViewActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" />
+        <activity
+            android:name="com.sinyee.android.develop.ChangeDeviceInfoActivity" />
+        <activity
+            android:name="com.sinyee.android.develop.EtPushTokenActivity" />
+        <activity
+            android:name="com.sinyee.android.develop.GlobalConfigActivity" />
+        <activity
+            android:name="com.sinyee.android.develop.NetworkErrorLogActivity"
+            android:launchMode="singleTop" />
+        <activity
+            android:name="com.sinyee.android.develop.DeveloperActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="sensor"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@style/InnerWebTheme"
+            android:name="com.sinyee.android.privacy.library.web.InnerWebActivity"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" />
+        <provider
+            android:name="com.sinyee.android.privacy.library.PrivacyFileProvider"
+            android:exported="false"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/privacy_file_paths" />
+        </provider>
+        <activity
+            android:name="com.sinyee.android.browser.activity.BrowserActivity"
+            android:process=":webView"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.sinyee.android.browser.activity.BrowserAdActivity"
+            android:process=":webView"
+            android:taskAffinity=":webView"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.sinyee.android.browser.activity.BrowserLandscapeAdActivity"
+            android:process=":webView"
+            android:taskAffinity=":webView"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.sinyee.android.browser.activity.BrowserLandscapeActivity"
+            android:process=":webView"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.sinyee.android.browser.activity.BrowserMainProcessActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.sinyee.android.browser.activity.BrowserLandscapeMainProcessActivity"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@style/BrowserLongScreenshotTheme"
+            android:name="com.sinyee.android.browser.activity.BrowserLongScreenshotActivity"
+            android:process=":webView"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@style/BrowserLongScreenshotTheme"
+            android:name="com.sinyee.android.browser.activity.BrowserLongScreenshotLandscapeActivity"
+            android:process=":webView"
+            android:launchMode="singleTop"
+            android:screenOrientation="landscape"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:hardwareAccelerated="true" />
+        <service
+            android:name="com.sinyee.android.browser.BrowserActiveService"
+            android:process=":webView" />
+        <provider
+            android:name="com.sinyee.android.modulebase.library.helper.SettingProvider"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.provider.SettingProvider" />
+        <receiver
+            android:name="com.sinyee.android.account.personalcenter.CheckOnlyDeviceReceiver" />
+        <activity
+            android:theme="@style/AdNoTitleTranslucentTheme"
+            android:name="com.sinyee.android.ad.ui.library.own.activity.VAdOwnComplianceElementsActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="behind"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|touchscreen|uiMode" />
+        <activity
+            android:theme="@style/AdNoTitleTranslucentTheme"
+            android:name="com.sinyee.android.ad.ui.library.own.activity.HAdOwnComplianceElementsActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="behind"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|touchscreen|uiMode" />
+        <activity
+            android:theme="@style/UtilTransparentTheme"
+            android:name="com.sinyee.android.util.Utils$TransActivity"
+            android:exported="false"
+            android:multiprocess="true" />
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+        <meta-data
+            android:name="com.sinyee.babybus.core.image.module.HuaweiGlideModule"
+            android:value="GlideModule" />
+        <meta-data
+            android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+            android:value="GlideModule" />
+        <provider
+            android:name="com.sinyee.babybus.ad.apibase.provider.BabyBusAdFileProvider"
+            android:exported="false"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.babybusad.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/babybus_ad_file_path" />
+        </provider>
+        <activity
+            android:name="com.sinyee.babybus.ad.core.internal.activity.BBAdWebViewActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:screenOrientation="behind"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.androidx-startup">
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+        <provider
+            android:name="com.babybus.aiolos.data.AiolosContentProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.AiolosContentProvider" />
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.sinyee.babybus.ipc.core.IPCContentProvider"
+            android:authorities="com.sinyee.babybus.nurseryrhymes.ipchelper" />
+        <meta-data
+            android:name="BABYBUSADSDK"
+            android:value="1" />
+        <meta-data
+            android:name="BABYBUS_AD_OWN"
+            android:value="com.sinyee.babybus.ad.own.OwnProvider" />
+    </application>
+</manifest>
