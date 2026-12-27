@@ -96,6 +96,7 @@
                 <category
                     android:name="android.intent.category.LEANBACK_LAUNCHER" />
             </intent-filter>
+            <meta-data android:name="beidouui_icon" android:value="tcl_launcher_card.png" />
         </activity>
         <activity
             android:theme="@style/LiveActivityTheme"
